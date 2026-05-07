@@ -1,0 +1,14 @@
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\bin\Debug\net10.0\prueba_examen.exe
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\bin\Debug\net10.0\prueba_examen.deps.json
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\bin\Debug\net10.0\prueba_examen.runtimeconfig.json
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\bin\Debug\net10.0\prueba_examen.dll
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\bin\Debug\net10.0\prueba_examen.pdb
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\obj\Debug\net10.0\prueba_examen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\obj\Debug\net10.0\prueba_examen.AssemblyInfoInputs.cache
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\obj\Debug\net10.0\prueba_examen.AssemblyInfo.cs
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\obj\Debug\net10.0\prueba_examen.csproj.CoreCompileInputs.cache
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\obj\Debug\net10.0\prueba_examen.dll
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\obj\Debug\net10.0\refint\prueba_examen.dll
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\obj\Debug\net10.0\prueba_examen.pdb
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\obj\Debug\net10.0\prueba_examen.genruntimeconfig.cache
+C:\Users\Daniel Romero\Desktop\C#\prueba_examen\prueba_examen\obj\Debug\net10.0\ref\prueba_examen.dll
